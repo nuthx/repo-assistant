@@ -20,6 +20,14 @@
     "enabled": true,
     "rules": {
       "preset": "recommended",
+      "a11y": {
+        "noLabelWithoutControl": {
+          "level": "on",
+          "options": {
+            "inputComponents": ["Switch"]
+          }
+        }
+      },
       "suspicious": {
         "noArrayIndexKey": "off",
         "noUnknownAtRules": "off"

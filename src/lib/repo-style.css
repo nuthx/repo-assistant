@@ -1,0 +1,17 @@
+@reference "tailwindcss";
+
+html:not(.repo-style-disabled) .border-bottom.color-border-muted.tmp-py-3 {
+  @apply border-b-0!;
+}
+
+html:not(.repo-style-disabled) li[itemprop="owns"] {
+  @apply mb-4 rounded-lg border! p-4!;
+}
+
+html:not(.repo-style-disabled) li[itemprop="owns"].private {
+  @apply border-l-4! border-l-orange-600!;
+}
+
+html:not(.repo-style-disabled) li[itemprop="owns"].public {
+  @apply border-l-4! border-l-emerald-600!;
+}
