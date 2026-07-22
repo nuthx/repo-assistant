@@ -1,6 +1,17 @@
-import { defineConfig } from 'wxt';
+import tailwindcss from "@tailwindcss/vite"
+import { defineConfig } from "wxt"
 
-// See https://wxt.dev/api/config.html
 export default defineConfig({
-  modules: ['@wxt-dev/module-react'],
-});
+  modules: ["@wxt-dev/module-react"],
+  vite: () => ({
+    plugins: [tailwindcss()],
+  }),
+  webExt: {
+    disabled: true,
+  },
+  manifest: {
+    name: "GitHub Repo Assistant",
+    description: "简单的 Github 仓库小助手",
+    permissions: ["storage"],
+  },
+})
